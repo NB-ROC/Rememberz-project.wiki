@@ -1,116 +1,152 @@
-Project Rememberz 
+Doel van het project
+Het doel van dit project is om een verbeterde versie van de Comfort ● Room te realiseren voor mensen met dementie. Deze ruimte wordt aangepast zodat alle elementen – zoals licht, geluid, geur en visuele prikkels – centraal bestuurd kunnen worden via een tablet. Hiermee willen we het welzijn van bewoners verbeteren, het werk van zorgpersoneel verlichten en de betrokkenheid van familie en vrienden vergroten. We doen dit omdat we geloven dat technologie kan bijdragen aan mensgerichte zorg.
 
- 
+Wat is de Comfort Room?
+De Comfort  Room is een kamer waarin cliënten zich kunnen ontspannen door op de juiste manier om te gaan met prikkels die bij hen passen. De ruimte is gericht op het verminderen van gedragsproblemen en het voorkomen van isolatie, met behulp van elementen zoals:
 
-Doel van het project 
+Muziek
 
-Het doel van dit project is om een verbeterde versie van de Comfort Room te realiseren voor mensen met dementie. Deze ruimte wordt aangepast zodat alle elementen – zoals licht, geluid, geur en visuele prikkels – centraal bestuurd kunnen worden via een tablet. Hiermee willen we het welzijn van bewoners verbeteren, het werk van zorgpersoneel verlichten en de betrokkenheid van familie en vrienden vergroten. We doen dit omdat we geloven dat technologie kan bijdragen aan mensgerichte zorg. 
+Films en fotoalbums
 
- 
+Geurverspreiding
 
-Eindresultaat 
+Licht en kleur
 
-Het eindresultaat is een volledig werkend prototype van een digitale aansturing van de Comfort Room. Hierbij maken we gebruik van een ESP32-module die fungeert als een soort Chromecast, waarop een webapplicatie gecast kan worden. Via een tablet kunnen zorgverleners eenvoudig deze webapplicatie openen en gebruiken om de sfeer in de ruimte aan te passen. Denk aan het instellen van rustgevende muziek, warme verlichting, kalmerende projecties of geuren. Het systeem is gebruiksvriendelijk en gericht op toepassing in zorginstellingen. 
+Uitzichtprojecties
 
- 
+Persoonlijke geheugenkoffer
 
-Randvoorwaarden en eisen 
+Voordelen
+Laat de cliënt tot rust komen via herkenbare en passende prikkels
 
-De Comfort Room moet voldoen aan de volgende eisen: 
-• Bedienbaar via een tablet (iPad of Android) 
-• ESP32 moet een webinterface kunnen weergeven (castbaar of benaderbaar) 
-• Intuïtieve gebruikersinterface voor zorgpersoneel 
-• Instelbare verlichting (kleur en intensiteit) 
-• Keuze uit meerdere rustgevende geluiden of muziek 
-• Visuele projecties kunnen worden weergegeven en aangepast 
-• Optioneel: geurverspreiding op afstand bedienbaar 
-• Systemen moeten veilig, stabiel en storingsvrij functioneren 
-• Toegankelijk voor zorgverleners zonder technische achtergrond 
+Zorgt voor een prettige sfeer in de ruimte
 
- 
+Verhoogt het algemeen welzijn van de cliënt
 
-Aanpak van het project 
+Helpt bij het voorkomen van gedragsproblemen en gevoelens van isolatie
 
-We gebruiken een iteratieve werkwijze, vergelijkbaar met Scrum. We werken in sprints van twee tot drie weken, waarin we steeds een nieuw onderdeel van het systeem ontwikkelen en testen. Taken worden verdeeld via een scrumbord of Trello. 
+Ontlast hulpverleners in hun dagelijkse werkzaamheden
 
- 
+Stimuleert hersenactiviteit op een positieve manier
 
-Activiteiten 
+Verbetert de kwaliteit van bezoekmomenten voor familie en vrienden
 
-Om het project succesvol te realiseren, voeren we de volgende activiteiten uit: 
-• Onderzoek naar bestaande Comfort Rooms en vergelijkbare technologische oplossingen 
-• Verkennen van de mogelijkheden van de ESP32 als draadloos "cast"-apparaat 
-• Ontwerpen van een webgebaseerde gebruikersinterface 
-• Ontwikkelen van een prototype waarin verlichting, geluid en projectie aangestuurd worden via de webinterface 
-• Testen in een simulatieomgeving of testruimte 
-• Feedback verzamelen van zorgpersoneel en doorvoeren van verbeteringen 
+Eindresultaat
+Het eindresultaat is een volledig werkend prototype voor digitale aansturing van de Comfort Room. Hierbij maken we gebruik van een ESP32-module die functioneert als de centrale computer die alles draadloos aanstuurt. Zorgverleners kunnen via een tablet eenvoudig deze webapplicatie openen en gebruiken om de sfeer in de ruimte aan te passen. Denk hierbij aan:
 
- 
+Rustgevende muziek selecteren
 
-Risico’s 
+Warme verlichting instellen (kleur & intensiteit)
 
-Enkele mogelijke risico’s zijn: 
-• Beperkingen van de ESP32 op het gebied van browserondersteuning of schermweergave 
-• Netwerkproblemen of verbindingsproblemen tussen tablet en ESP32 
-• Complexiteit van het casten of hosten van de webinterface 
-• Onvoldoende gebruiksvriendelijkheid voor zorgpersoneel 
-• Tijdgebrek voor het implementeren van alle functionaliteiten 
+Kalmerende beelden of projecties starten
 
- 
+Geurverspreiding activeren (optioneel)
 
-Aanpak bijstellen 
+Het systeem is gebruiksvriendelijk en speciaal ontworpen voor gebruik in zorginstellingen.
 
-Als blijkt dat het casten van de webapplicatie via de ESP32 te complex of instabiel is, kan worden gekozen voor alternatieve benaderingen zoals directe bediening via een lokale webserver of een andere microcontroller met krachtigere webfunctionaliteiten (bijv. Raspberry Pi Pico W of ESP32 met externe display). 
+Randvoorwaarden en eisen
+De Comfort Room moet voldoen aan de volgende eisen:
 
- 
+Bedienbaar via tablet (iPad of Android)
 
-Projectfasering 
+ESP32 moet de ruimte kunnen beheren
 
-Probleemanalyse en behoefteonderzoek 
+goed bedachte gebruikersinterface voor zorgpersoneel
 
-Technisch onderzoek naar ESP32 en castingmogelijkheden 
+Instelbare verlichting (kleur en intensiteit)
 
-Ontwerp van de gebruikersinterface en onderliggende logica 
+Selectie van rustgevende muziek/geluiden
 
-Ontwikkeling van de aansturing voor licht en geluid via de ESP32 
+Aanpasbare visuele projecties
 
-Toevoegen van visuele projectie- en geurmodules 
+Optioneel: geurverspreiding op afstand bedienbaar
 
-Testen en verbeteren op basis van gebruikersfeedback 
+Systeem moet veilig, stabiel en storingsvrij zijn
 
-Eindpresentatie en documentatie 
+Geschikt voor niet-technische gebruikers
 
- 
+Aanpak van het project
+We hanteren een scrum aanpak. Er wordt gewerkt in sprints van 2 à 3 weken waarin telkens een deel van het systeem wordt ontwikkeld en getest. Taken en voortgang worden bijgehouden via Trello of een scrumbord.
 
-Planning 
+Activiteiten
+Onderzoek naar bestaande Comfort Rooms en technologieën
 
-De geschatte looptijd van het project is ongeveer drie maanden. Elke drie weken is er een sprint-review waarin de voortgang wordt gepresenteerd en besproken. 
+Verkenning van de ESP32 als draadloos ‘cast’ apparaat
 
- 
+Ontwerpen van een webgebaseerde interface
 
-Projectorganisatie 
+Ontwikkelen van prototype voor licht, geluid en projectie via webinterface
 
-Het projectteam bestaat uit [namen invullen]. Elk teamlid heeft een toegewezen rol, zoals: 
-• Hardwareontwikkeling 
-• Webapplicatieontwikkeling 
-• Interfaceontwerp 
-• Test en validatie 
-Taken en voortgang worden beheerd in Trello. 
+Testen in simulatie- of echte zorgomgeving
 
- 
+Feedback verzamelen van zorgpersoneel en verbeteren
 
-Kwaliteitsbewaking 
+Risico’s
+Beperkingen van de ESP32 op gebied van schermweergave of browsersupport
 
-We waarborgen kwaliteit door: 
-• Regelmatige testmomenten in te plannen 
-• Feedback van zorgpersoneel en begeleiders te verwerken 
-• De code overzichtelijk en herbruikbaar te houden 
-• Hardwareconfiguraties goed te documenteren 
+Verbindingsproblemen tussen tablet en ESP32
 
- 
+Technische complexiteit bij casten of hosten van de webinterface
 
-Communicatieplan 
+Moeilijke bediening voor zorgpersoneel
 
-Het team communiceert wekelijks tijdens vaste projectmomenten (bijvoorbeeld op school of via online vergaderingen). Na elke sprint wordt de voortgang gepresenteerd aan de begeleider of opdrachtgever, en worden nieuwe doelen gesteld. 
+Tijdtekort voor implementatie van alle modules
 
- 
+Aanpak bijstellen
+Indien het casten via ESP32 te complex of instabiel blijkt, schakelen we over naar:
+
+Lokale bediening via een interne webserver op ESP32
+
+Alternatief: krachtigere microcontroller zoals Raspberry Pi Pico W
+
+Externe schermen indien nodig
+
+Projectfasering
+Probleemanalyse en behoefteonderzoek
+
+Technisch onderzoek naar ESP32 en castmogelijkheden
+
+Ontwerp van gebruikersinterface en systeemlogica
+
+Aansturing van licht en geluid via ESP32
+
+Toevoegen van projectie- en geurmodules
+
+Testen en bijstellen op basis van feedback
+
+Eindpresentatie en documentatie
+
+Planning
+Het project loopt ongeveer drie maanden. Elke drie weken volgt een sprint-review waarin de voortgang wordt besproken met de opdrachtgever/begeleider.
+
+Projectorganisatie
+Het projectteam bestaat uit [namen invullen], met elk een eigen rol:
+
+Hardwareontwikkeling
+
+Webapplicatieontwikkeling
+
+Interfaceontwerp
+
+Test & validatie
+
+Taken en voortgang worden beheerd via Trello.
+
+Kwaliteitsbewaking
+Kwaliteit wordt gewaarborgd door:
+
+Regelmatige testmomenten
+
+Actieve verwerking van gebruikersfeedback
+
+Schone, herbruikbare code
+
+Goede documentatie van hardware en instellingen
+
+Communicatieplan
+Wekelijkse overlegmomenten (live of online)
+
+Sprint-presentaties aan begeleider of opdrachtgever
+
+Nieuwe doelen na elke sprint
+
